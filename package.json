@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@llamaindex/liteparse-wasm": "^2.22.0"
+  }
+}
